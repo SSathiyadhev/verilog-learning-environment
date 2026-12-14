@@ -2,41 +2,14 @@
 
 A **personal Verilog learning environment**.
 
-This repository exists to remove **tooling and organization friction** so users can focus on **writing RTL and testbenches**.
-The **setup itself** is the point — not the RTL inside it.
-
-RTL modules and testbenches here are **learning experiments** and may be wrong.
-If something runs, it only means it **compiled and simulated**.
-
 ---
 
 ## Contents
-
-* [What This Repository Is / Is Not](#what-this-repository-is--is-not)
 * [Using the Environment (Required Rules)](#using-the-environment-required-rules)
 * [Directory Structure](#directory-structure)
 * [Tools Required (Fedora)](#tools-required-fedora)
 * [Makefile Targets](#makefile-targets)
-* [Disclaimer](#disclaimer)
 * [License](#license)
-
----
-
-## What This Repository Is / Is Not
-
-### Provides
-
-* Fixed directory structure
-* Makefile-based simulation flow
-* Interactive menu for running simulations
-* Consistent naming conventions
-
-### Does NOT Provide
-
-* No correctness checking
-* No verification enforcement
-* No reference designs
-* No teaching of Verilog concepts
 
 ---
 
@@ -194,23 +167,6 @@ wave   Open waveform
 all    lint → build → run
 clean  Remove build and wave files
 ```
-
----
-
-## Disclaimer
-
-This environment guarantees:
-
-* Correct tool invocation
-* Consistent file organization
-
-It does **not** guarantee:
-
-* RTL correctness
-* Testbench validity
-* Meaningful results
-
-Learning and debugging are the user’s responsibility.
 
 ---
 
